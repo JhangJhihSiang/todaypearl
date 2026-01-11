@@ -22,7 +22,7 @@ const Hero = () => {
 
         <div className='text-center'>
 
-          <h1 className="text-4xl font-bold text-gray-900 mb-6 ">今珠市集資訊：</h1>
+          <h1 className="text-4xl font-bold text-gray-900 mb-6 ">今珠市集出攤資訊：</h1>
 
           <p className="text-lg text-gray-700 mb-6">1/17~1/18:駁二大義/大勇</p>
 
