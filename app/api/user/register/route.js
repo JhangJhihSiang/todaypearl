@@ -46,7 +46,10 @@ export async function POST(req) {
       name,
       email,
       password: hashedPassword,
-      role: email === process.env.ADMIN_EMAIL && password === process.env.ADMIN_PASSWORD ? 'admin': 'user',
+      role: (
+              (email === process.env.ADMIN_EMAIL && password === process.env.ADMIN_PASSWORD ) ||
+              (email === process.env.ADMIN_2_EMAIL && password === process.env.ADMIN_2_PASSWORD) 
+            ) ? 'admin': 'user',
     });
 
     // 保存用戶到數據庫
