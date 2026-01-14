@@ -127,8 +127,7 @@ const Add = () => {
 
           <p className='mb-2'>上傳圖片</p>
 
-          <div className='flex gap-6'>
-
+          <div className='grid grid-cols-2 gap-4 sm:flex sm:gap-6'>
 
             {/* 創建長度為 4 的陣列 */}
             {/* 用戶在 index 1 的位置新增檔案時會觸發 OnChange，
