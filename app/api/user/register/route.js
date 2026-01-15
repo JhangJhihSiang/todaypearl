@@ -47,7 +47,7 @@ export async function POST(req) {
       email,
       password: hashedPassword,
       role: (
-              (email === process.env.ADMIN_EMAIL && password === process.env.ADMIN_PASSWORD ) ||
+              (email === process.env.ADMIN_1_EMAIL && password === process.env.ADMIN_1_PASSWORD ) ||
               (email === process.env.ADMIN_2_EMAIL && password === process.env.ADMIN_2_PASSWORD) 
             ) ? 'admin': 'user',
     });

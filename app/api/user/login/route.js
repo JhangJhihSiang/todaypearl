@@ -27,7 +27,7 @@ export async function POST(req) {
         const user = await userModel.findOne({ email });
 
         if (!user) {
-            return NextResponse.json({ success: false, message: "User doesn't exist" })
+            return NextResponse.json({ success: false, message: "用戶不存在" })
         }
 
         const isMatch = await bcrypt.compare(password, user.password);
